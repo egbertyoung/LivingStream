@@ -1,0 +1,16 @@
+# 忽略 Python 缓存
+__pycache__/
+*.py[cod]
+
+# 忽略前端依赖包
+node_modules/
+dist/
+
+# 忽略业务数据（非常重要！保护隐私）
+data/
+*.json
+*.log
+
+# 忽略系统文件
+.DS_Store
+.env
